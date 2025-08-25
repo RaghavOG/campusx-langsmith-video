@@ -10,13 +10,13 @@ from langchain_core.prompts import ChatPromptTemplate
 from langchain_core.runnables import RunnableParallel, RunnablePassthrough, RunnableLambda
 from langchain_core.output_parsers import StrOutputParser
 
-load_dotenv()  # expects OPENAI_API_KEY in .env
+load_dotenv()  
 
-PDF_PATH = "islr.pdf"  # <-- change to your PDF filename
+PDF_PATH = "islr.pdf"  
 
 # 1) Load PDF
 loader = PyPDFLoader(PDF_PATH)
-docs = loader.load()  # one Document per page
+docs = loader.load()  
 
 # 2) Chunk
 splitter = RecursiveCharacterTextSplitter(chunk_size=1000, chunk_overlap=150)

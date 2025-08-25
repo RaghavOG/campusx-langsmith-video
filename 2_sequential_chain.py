@@ -15,7 +15,7 @@ prompt2 = PromptTemplate(
     input_variables=['text']
 )
 
-model = ChatOpenAI()
+model = ChatOpenAI(model='gpt-3.5-turbo', temperature=0)
 
 parser = StrOutputParser()
 
